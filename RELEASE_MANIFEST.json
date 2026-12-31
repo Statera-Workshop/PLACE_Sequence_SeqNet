@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ps_seqnet_model.pth",
+      "run": "ps_seqnet",
+      "sha256": "a20255c91574caf4e5ae30a9013f2b016928211f527059dfdae0bb8129e4d786",
+      "mb": 7.8
+    }
+  ]
+}
