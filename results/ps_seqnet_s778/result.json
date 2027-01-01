@@ -1,0 +1,33 @@
+{
+  "model": "ps_seqnet_s778",
+  "group": "PLACE",
+  "stage": "S-train",
+  "metric": "recall_at_1",
+  "value": 0.9949281215667725,
+  "baseline": 0.6415891647338867,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.6916
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-01 22:16:10",
+  "extra": {
+    "data": "KITTI Object, synthetic routes",
+    "seed": 778,
+    "light_reimplementation": true,
+    "database": 1196,
+    "queries": 1192,
+    "params": 1952688,
+    "train_min": 2.6,
+    "recall1_single_descriptor": 0.8072696328163147,
+    "simple_reference_recall1": 0.6415891647338867,
+    "peak_vram_gb": 0.83,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.6036296726514896,
+  "last10_loss": 0.03272526127131035,
+  "steps": 6000,
+  "gpu_h": 0.043,
+  "end": "2027-01-01 22:18:46"
+}
